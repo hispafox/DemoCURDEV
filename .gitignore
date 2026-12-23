@@ -1,0 +1,9 @@
+bin/
+obj/
+node_modules/
+*.db
+.env
+.env.*
+*.user
+.vs/
+DemoCURDEV.zip

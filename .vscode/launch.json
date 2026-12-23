@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Demo Consola: CSV correcto",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-demo-consola",
+      "program": "${workspaceFolder}/demo-consola/bin/Debug/net10.0/DemoConsola.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/demo-consola",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": "Demo Consola: CSV con fila defectuosa",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-demo-consola",
+      "program": "${workspaceFolder}/demo-consola/bin/Debug/net10.0/DemoConsola.dll",
+      "args": [
+        "${workspaceFolder}/demo-consola/data/contactos-con-error.csv"
+      ],
+      "cwd": "${workspaceFolder}/demo-consola",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "justMyCode": true
+    },
+    {
+      "name": ".NET Core Attach",
+      "type": "coreclr",
+      "request": "attach"
+    }
+  ]
+}
