@@ -2,6 +2,8 @@
 
 Aplicación de lista de tareas que construiremos durante el curso: una **API ASP.NET Core** en capas y un **frontend React**. Este README es la guía para personas. Si usas un asistente de código, él debe leer `AGENTS.md`.
 
+**Versión actual:** 0.2 (23 de diciembre de 2026)
+
 ## Qué vamos a construir
 
 Un CRUD de tareas:
@@ -78,3 +80,12 @@ La base SQLite suele ser un archivo local (por ejemplo `todos.db`). No hace falt
 | `AGENTS.md` | El asistente de código: convenciones, capas y la regla de no adelantar el temario |
 
 Si algo de este README se queda atrás respecto al código (puerto, nombre de proyecto, script de npm), actualízalo en el mismo cambio o deja constancia. No hace falta duplicar aquí las reglas internas del agente.
+
+## Versiones
+
+Control básico del estado del repositorio. Cada fila es un hito en `main`. Al avanzar el temario, se sube la versión y se añade una fila.
+
+| Versión | Fecha | Qué incluye |
+| --- | --- | --- |
+| 0.1 | 2026-12-23 | Arranque del repo: `README.md`, `AGENTS.md`, `.gitignore` y configuración de VS Code |
+| 0.2 | 2026-12-23 | Skill de mensajes de commit en `.cursor/skills/commit-messages` |
